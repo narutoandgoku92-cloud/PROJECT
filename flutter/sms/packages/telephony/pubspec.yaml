@@ -1,0 +1,15 @@
+name: telephony
+description: Local patched copy of telephony plugin with namespace.
+version: 0.2.0+local
+homepage: https://pub.dev/packages/telephony
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.shounakmulay.telephony
+        pluginClass: TelephonyPlugin
