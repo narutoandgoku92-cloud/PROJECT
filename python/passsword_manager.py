@@ -7,7 +7,8 @@ import random
 def password_generator(length = 8):
     alpha = string.ascii_letters
     num = string.digits
-    char  = alpha + num
+    punc = string.punctuation
+    char  = alpha + num + punc
     formed  = []
     try:
 
